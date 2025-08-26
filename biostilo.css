@@ -1,0 +1,73 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    line-height: 1.6; /*altura das linhas, espaçamentos entre elas*/
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 20px; /*como o container se posiciona no centro da tela*/
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    font-size: 40px;
+    color: #006400;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #ccc;
+    padding-bottom: 10px;
+}
+
+h2 {
+    font-size: 28px;
+    color: #004080;
+    margin-top: 30px;
+}
+
+h3 {
+    font-size: 22px;
+    color: #008080;
+    margin-top: 20px;
+}
+
+h4 {
+    font-size: 22px;
+    color: #013364;
+    margin-bottom: 10px;
+}
+
+.ultli {
+    border-bottom: 3px solid #ccc;
+    padding-bottom: 20px; /*o espaçamento da borda e seu conteúdo, o bottom especifica que só a parte debaixo deve ser modificada*/
+}
+
+ol {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 20px;
+}
+
+a {
+    color: #004080;
+}
+
+img {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    border-radius: 3px;
+    box-shadow: 0px 6px 18px rgba(0,0,0,0.1);
+}
